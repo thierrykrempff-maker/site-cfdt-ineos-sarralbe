@@ -3090,54 +3090,6 @@ svg {
 }
 
 /* ---------- info flash « merci » et article de remerciement ---------- */
-.home-poster--merci {
-  border-left: 5px solid #d92d20;
-  background: #ffffff;
-}
-
-.home-poster__merci {
-  grid-column: 1 / -1;
-  margin: -2px 0 0;
-  color: #d92d20;
-  font-family: var(--display-font);
-  font-size: clamp(50px, 6.6vw, 62px);
-  font-weight: 900;
-  line-height: 0.92;
-  letter-spacing: -2px;
-  text-align: center;
-  text-transform: uppercase;
-  text-shadow: 0 3px 0 rgba(217, 45, 32, 0.16);
-}
-
-.home-poster__visual--merci {
-  display: grid;
-  place-items: center;
-  align-self: stretch;
-  min-height: 130px;
-  background: linear-gradient(145deg, #f39200, #ffb94a);
-}
-
-.home-poster__visual--merci svg {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: 150px;
-}
-
-.home-poster--merci .home-poster__label {
-  color: #d92d20;
-}
-
-.home-poster--merci .home-poster__link {
-  background: #d92d20;
-  color: #ffffff;
-}
-
-.home-poster--merci .home-poster__link:hover,
-.home-poster--merci .home-poster__link:focus-visible {
-  background: #b42318;
-}
-
 .feed-post__article .feed-merci {
   display: block;
   margin: 4px 0 0;
